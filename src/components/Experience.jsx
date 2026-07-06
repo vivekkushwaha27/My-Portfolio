@@ -2,14 +2,26 @@ import React from "react";
 
 const experiences = [
   {
+    company: "Quale Infotech",
+    role: "Associate Software Engineer",
+    duration: "Dec 2025 - Present",
+    description: [
+      "Work in depth across .NET Core and Angular building modules for an invoicing, accounting, and GST (Goods and Services Tax) compliance product used by business clients.",
+      "Design and manage SQL Server database schemas, writing stored procedures, functions, and views to handle invoice generation, ledger entries, and GST tax computation logic.",
+      "Build optimized REST APIs with strict request/response validation, ensuring accurate GST rate application and reducing invalid or duplicate transaction entries.",
+      "Participate in schema migrations and code reviews, coordinating closely with QA and business teams to ensure GST-compliant releases."
+    ]
+  },
+  {
     company: "Logimonk Technologies",
     role: "Junior Software Engineer",
     duration: "Feb 2025 - Oct 2025",
     description: [
+      "Promoted from Software Trainee to Junior Software Engineer within 3 months for strong performance and rapid ramp-up on production codebases",
       "Developed responsive Angular UIs from Figma designs using Bootstrap and Angular Material, creating reusable Angular components that reduced code by 20%.",
-      "Built 15+ secure RESTful APIs using .NET Core and Entity Framework Core, improving data retrieval performance by 30% and ensuring secure user access via JWT authentication."
+      "Built secure RESTful APIs using .NET Core and Entity Framework Core, improving data retrieval performance by 30% and ensuring secure user access via JWT authentication."
     ]
-  }
+  },
 ];
 
 export default function Experience() {

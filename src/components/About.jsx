@@ -22,9 +22,9 @@ export default function About() {
             </span>{" "}
             experienced in building web applications using{" "}
             <span className="text-indigo-300">.NET Core</span>,{" "}
+            <span className="text-indigo-300">WEB API</span>,{" "}
             <span className="text-indigo-300">Angular</span>,{" "}
-            <span className="text-indigo-300">Java</span>, and{" "}
-            <span className="text-indigo-300">SQL</span>. Skilled in converting
+            <span className="text-indigo-300">SQL Server</span>. Skilled in converting
             Figma designs into responsive interfaces and developing{" "}
             <span className="text-indigo-300">REST APIs</span> with{" "}
             <span className="text-indigo-300">JWT authentication</span>.
@@ -38,7 +38,7 @@ export default function About() {
             </span>
             ,{" "}
             <span className="text-indigo-300">MVC architecture</span>, and{" "}
-            <span className="text-indigo-300">Repository Patterns</span>, with
+            <span className="text-indigo-300">Repository, CQRS Patterns</span>, with
             hands-on experience working in{" "}
             <span className="text-indigo-300">Agile environments</span> to
             deliver scalable and maintainable code.

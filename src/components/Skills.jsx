@@ -1,11 +1,11 @@
 import React from "react";
 
 const skillCategories = {
-  Frontend: ["Angular", "Bootstrap", "Material UI", "HTML", "CSS", "TypeScript", "JavaScript", "React"],
-  Backend: ["C#", "Java", ".NET Core", "ASP.NET Core Web API", "Entity Framework Core", "Spring Boot (Basic)", "REST APIs", "JWT Authentication"],
-  Databases: ["MySQL", "SQL Server", "PostgreSQL", "SQL", "MongoDB"],
-  Tools: ["Git", "GitHub", "Postman", "VS Code", "Visual Studio"],
-  Other: ["OOP", "DSA", "MVC", "Repository Pattern", "Agile", "Java JDBC"],
+  Frontend: ["Angular", "Bootstrap", "Material UI", "HTML", "CSS", "TypeScript", "JavaScript", "Next"],
+  Backend: ["C#", ".NET Core", "ASP.NET Core Web API", "Entity Framework Core", "Spring Boot (Basic)", "REST APIs", "JWT Authentication"],
+  Databases: ["SQL Server", "PostgreSQL", "SQL", "MongoDB"],
+  Tools: ["Git", "GitHub", "Postman", "Visual Studio Code", "Visual Studio"],
+  Other: ["OOP", "DSA", "MVC", "Repository Pattern", "Agile", "Core Java"],
 };
 
 export default function Skills() {
